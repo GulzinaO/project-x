@@ -1,0 +1,33 @@
+# just human friendly name for a workflow
+name: Terraform Deploy
+
+# trigger, when the job should trigger
+on:
+    # automated trigger, most of the time it's "git push" event or "merge PR"
+    push:
+        branches:
+        - 'main'
+        - 'staging'
+        - 'feature/**'
+    # manual trigger
+    workflow_dispatch:
+
+    # define the job, what should GitHub run?
+jobs:
+    deploy:
+        runs-on: ubuntu-latest
+
+        steps:
+        # - name: Clone repo
+        #    run:
+        #     git clone git@github.com:Gulzik/project-x.git
+
+        - name: Clone repo
+          uses: actions/checkout@v3
+          # with:
+          #   repository: Gulzik/project-x
+  
+        - name: list files
+          run: |
+            ls
+            tree

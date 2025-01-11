@@ -1,0 +1,7 @@
+resource "aws_vpc" "demo_vpc" {
+  cidr_block = var.cidr
+
+  tags = {
+    Name = var.vpc_name
+  }
+}
