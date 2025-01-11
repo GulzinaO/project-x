@@ -1,6 +1,6 @@
-module "ssousers" {
-   source = "../sso-users"
-}
+# module "ssousers" {
+#    source = "../sso-users"
+# }
 
 # locals {
 #   engineers = [
