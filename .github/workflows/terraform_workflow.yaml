@@ -39,10 +39,10 @@ jobs:
             role-to-assume: arn:aws:iam::025066256809:role/github-actions-project-x-role-dev
             role-session-name: gha-terraform-session
         
-        # - name: Set up Terraform
-        #   uses: hashicorp/setup-terraform@v2
-        #   with:
-        #     terraform_version: '1.9.7' 
+        - name: Set up Terraform
+          uses: hashicorp/setup-terraform@v2
+          with:
+            terraform_version: '1.9.7' 
     
   
         # - name: list files
