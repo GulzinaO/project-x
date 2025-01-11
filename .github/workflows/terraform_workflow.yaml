@@ -12,6 +12,11 @@ on:
     # manual trigger
     workflow_dispatch:
 
+permissions:
+  id-token: write # This is required for requesting the JWT
+  contents: read  # This is required for actions/checkout
+
+
     # define the job, what should GitHub run?
 jobs:
     deploy:
@@ -30,7 +35,7 @@ jobs:
         - name: Configure AWS Credentials
           uses: aws-actions/configure-aws-credentials@v4
           with:
-            aws-region: us-east-2
+            aws-region: us-east-1
             role-to-assume: arn:aws:iam::025066256809:role/github-actions-project-x-role-dev
             role-session-name: gha-terraform-session
 
