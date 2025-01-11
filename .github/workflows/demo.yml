@@ -1,0 +1,27 @@
+name: Demo Workflow
+
+# Controls when the workflow will run
+on:
+  # Triggers the workflow on push or pull request events but only for the "main" branch
+  push:
+    branches: [ "feature/gha-demo" ]
+  
+
+  # Trigger when push happens to amin brainch
+  workflow_dispatch:
+
+jobs:
+  build:  
+  # run on Github server
+    runs-on: ubuntu-latest
+
+  
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Run a multi-line script
+        run: |
+          cd roo-project-x/
+          terraform init
+          terraform plan
+          terraform apply
