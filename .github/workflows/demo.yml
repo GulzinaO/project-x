@@ -21,6 +21,7 @@ jobs:
 
       - name: Run a multi-line script
         run: |
-          echo $(()2+3)
-          echo "This is super simple job for me to execute"
-          sleep 20
+          cd roo-project-x/
+          terraform init
+          terraform plan
+          terraform apply
