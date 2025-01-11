@@ -6,12 +6,12 @@ terraform {
     }
   }
 
-  backend "s3" {
-    bucket = "project-x-state-bucket-025066256809"
-    key    = "terraform.tfstate"
-    region = "us-east-1"
-    dynamodb_table = "tf-state-lock"
-  }
+  # backend "s3" {
+  #   bucket = "project-x-state-bucket-025066256809"
+  #   key    = "terraform.tfstate"
+  #   region = "us-east-1"
+  #   dynamodb_table = "tf-state-lock"
+  # }
 }
 
 
