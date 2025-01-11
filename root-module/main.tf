@@ -26,11 +26,11 @@
 # }
 
 
-# module "my_first_vpc" {
-#     source = "../vpc-module"
-#     cidr = "10.50.0.0/16"
-#     vpc_name = "Project X demo vpc 24B"
-# }
+module "my_first_vpc" {
+    source = "../vpc-module"
+    cidr = "10.50.0.0/16"
+    vpc_name = "Project X demo vpc 24B"
+}
 
 #  module "my_first_subnet" {
 #     source = "../vpc-subnet-module"
