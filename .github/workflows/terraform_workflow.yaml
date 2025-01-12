@@ -36,7 +36,7 @@ jobs:
           uses: aws-actions/configure-aws-credentials@v4
           with:
             aws-region: us-east-1
-            role-to-assume: arn:aws:iam::025066256809:role/github-actions-project-x-role-dev
+            role-to-assume: ${{ vars.IAM_ROLE }}
             role-session-name: gha-terraform-session
         
         - name: Set up Terraform
