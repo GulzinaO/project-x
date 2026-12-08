@@ -1,3 +1,3 @@
 # project-x
-practicing Gitops and Github Actions
+practicing GitOps and Github Actions
 
